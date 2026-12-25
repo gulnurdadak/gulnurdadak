@@ -1,4 +1,4 @@
-# Hi there, I'm Sümeyye Gülnur K. 👋
+# Hi there, I'm Sümeyye G.K. 👋
 ### Software Specialist | MSc. Student at Fırat University
 
 I am a Software Specialist with a strong focus on building scalable enterprise applications, specializing in *.NET Microservices, **CQRS Pattern, and **Event-Driven Architectures. Currently, I am also pursuing my Master's degree, researching **Rasa-based chatbots* and *Large Data Model optimization*.
